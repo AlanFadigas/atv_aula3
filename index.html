@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal de Notícias</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+      line-height: 1.6;
+    }
+    header, footer {
+      background: #1a0380;
+      color: white;
+      padding: 1rem;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      gap: 1rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+    main {
+      display: grid;
+      grid-template-columns: 3fr 2fr 1fr;
+      gap: 1rem;
+      padding: 1rem;
+    }
+    article {
+      background: white;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+    aside {
+      background: rgb(79, 153, 202);
+      padding: 1rem;
+      border-radius: 8px;
+    }
+    img {
+      border-radius: 10px;
+      width: 100%;
+    }
+    section {
+      margin-bottom: 1rem;
+    }
+    footer {
+      text-align: center;
+    }
+  </style>
+<!--🔹 body
+
+font-family → define a fonte do site (Arial ou alternativa sans-serif)
+margin: 0 → remove margem padrão do navegador (evita “borda branca”)
+background → cor de fundo da página (cinza claro)
+line-height → aumenta o espaçamento entre linhas (melhora leitura)
+
+background → fundo escuro
+color → texto branco
+padding → espaço interno (respiro visual)
+
+Aplica o mesmo estilo para topo e rodapé.
+
+list-style: none → remove bolinhas da lista
+padding: 0 → remove espaçamento padrão
+display: flex → coloca itens lado a lado
+gap → espaço entre os itens do menu
+
+color → links ficam brancos
+text-decoration: none → remove sublinhado
+
+display: grid → ativa layout em grade
+grid-template-columns → define 3 colunas:
+3fr → coluna principal (maior)
+2fr → lateral
+2fr → outra lateral
+gap → espaço entre colunas
+padding → espaço interno
+
+Resultado: layout tipo portal (conteúdo + laterais)
+
+background → fundo branco (destaca do fundo cinza)
+padding → espaço interno
+border-radius → bordas arredondadas
+
+Usado para conteúdo principal (ex: notícia)
+
+Igual ao article, mas usado para conteúdo lateral:
+
+margin-bottom → espaço abaixo de cada seção
+
+ Serve para separar blocos de conteúdo.
+
+text-align: center → centraliza o texto no rodapé-->
+<body>
+
+<header>
+  <h1>Portal de Notícias</h1>
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#politica">Política</a></li>
+      <li><a href="#economia">Economia</a></li>
+      <li><a href="#tecnologia">Tecnologia</a></li>
+      <li><a href="#esportes">Esportes</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <article>
+      <header>
+        <h1>Avião espião de US$ 270 milhões dos EUA é destruído por drones do Irã; veja fotos</h1>    
+        <p><time datetime="2026-03-29">29 de Março de 2026</time></p>
+      </header>
+      <p>Imagens verificadas mostram aeronave militar de vigilância dos EUA destruída 
+         após ataque à base na Arábia Saudita; ofensiva deixou ao menos 12 soldados feridos.</p>
+      <img src="img/aviao.jpeg" >
+      </footer>
+    </article>
+<!-- Coteúdo independente-->
+    <article>
+      <header>
+        <h2>Irã se prepara para ataque dos EUA; países do Oriente Médio se reúnem</h2>
+      </header>
+      <p>Trump avalia invasão terrestre para extrair urânio do Irã.</p>
+<footer>
+    <h2>Região de Feira de Santana</h2>      
+            <iframe 
+                src="https://www.google.com/maps?q=Feira%20de%20Santana&output=embed"
+                width="95%"
+                height="100">
+            </iframe>
+      </footer>
+    </article>
+  </section>
+<!-- Coteúdo lateral-->
+  <aside>
+    <section>
+      <h3>Últimas Notícias</h3>
+      <ul>
+        <li><a href="#">Catedral Metropolitana de Sant’Ana terá programação especial na Semana Santa; confira</a></li>
+        <li><a href="#">Cuca recebe a temporada de 2026 dos Master Classes de Balé Clássico</a></li>
+        <li><a href="#">Como escolher o calçado ideal para o dia a dia: conforto para longas horas</a></li>
+        <img src="img/Calcado.webp" >
+      </ul>
+    </section>
+
+    <section>
+      <h3>Esportes</h3>
+      <p>Multa rescisória deixa futuro incerto para Pulgar no Flamengo; entenda</p>
+      <img src="img/jogador.jpeg" >
+      <p>Presidente do Vasco é denunciado no STJD: 'Conduta reprovável'</p>
+       <img src="img/presidentevasco.jpg" >
+    </section>
+  </aside>
+  <aside>
+    <section>
+      <h3>Podcasts</h3>
+      <ul>
+        <li><a href="#">Moçambicano produz vídeos sobre Feira de Santana e conta sobre a experiência de viver na Princesa do Sertão</a></li>
+        <li><a href="#">Ciclo de violência e desigualdade: o que está por trás do aumento de feminicídios no Brasil</a></li>
+        <li><a href="#">Por que os relacionamentos estão acabando? Neuropsicóloga analisa padrões, “chifres antenados” e o peso das expectativas</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Agenda Cultural</h3>
+      <p>Sob as estrelas: Livro de contos aborda reencontros e nuances da experiência humana</p>
+      <img src="img/sobestrelas.jpg" >
+      <p>O livro Sob as Estrelas propõe uma pausa no ritmo acelerado do cotidiano para refletir sobre escolhas, valores e caminhos pessoais.</p>
+    </section>
+  </aside>
+</main>
+<!-- rodapé-->
+<footer><a href="https://www.whatsapp.com/" target="_blank"> Suporte via WhatsApp</a>
+        
+  <p>&copy; 2026 Portal de Notícias. Todos os direitos reservados.</p>
+   
+</footer>
+
+</body>
+</html>
